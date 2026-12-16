@@ -1,64 +1,572 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-<meta name="theme-color" content="#080d16"/>
-<meta name="description" content="Sai Bharath S — Aeronautical Engineering, Artificial Intelligence, simulation and software portfolio."/>
-<meta property="og:title" content="Sai Bharath S — Mission Control"/>
-<meta property="og:description" content="An interactive engineering portfolio exploring the intersection of flight and intelligent systems."/>
-<meta property="og:type" content="website"/>
-<meta property="og:image" content="assets/photo2.jpg"/>
-<title>Sai Bharath S — Mission Control</title>
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
-<style>
-:root{color-scheme:dark;--bg:#080d16;--bg2:#0b1522;--panel:#101e2b;--glass:#0e1c2bda;--text:#ecf5ff;--muted:#a8b8c8;--line:#284052;--accent:#90efcf;--accent2:#7eacff;--gold:#f6c991;--danger:#ff857b;--shadow:rgba(0,0,0,.45)}
-body[data-theme="light"]{color-scheme:light;--bg:#f2f6f8;--bg2:#e6eef3;--panel:#fff;--glass:#fffffff0;--text:#132234;--muted:#4d6477;--line:#d3e0e7;--accent:#087b65;--accent2:#306ec2;--gold:#99621a;--danger:#be433f;--shadow:#718a9940}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.64 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,a{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}p{color:var(--muted)}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}button[disabled]{opacity:.4;cursor:default}::selection{background:var(--accent);color:var(--bg)}
-.bggrid{position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse 55% 40% at 80% 5%,#20435d55,transparent 90%),linear-gradient(transparent 39px,var(--line) 40px),linear-gradient(90deg,transparent 39px,var(--line) 40px);background-size:auto,40px 40px,40px 40px;opacity:.25}.aurora{position:fixed;z-index:-1;pointer-events:none;top:-300px;left:-200px;width:800px;height:800px;background:radial-gradient(circle,#12665b3b 0,transparent 68%);filter:blur(28px)}
-#stars{position:absolute;inset:0;width:100%;height:100%;opacity:.8;pointer-events:none}header{position:sticky;top:0;z-index:30;border-bottom:1px solid var(--line);background:var(--glass);backdrop-filter:blur(22px)}.nav{width:min(1320px,calc(100% - 48px));margin:auto;height:72px;display:flex;align-items:center;gap:27px}.logo{display:flex;align-items:center;gap:11px;font-size:13px;font-weight:850;letter-spacing:.15em}.sigil{width:36px;height:36px;border:1px solid var(--accent);border-radius:12px;display:grid;place-items:center;color:var(--accent);font-weight:900}.navlinks{display:flex;gap:23px;margin-left:auto}.navlinks a{color:var(--muted);font-size:13px;font-weight:650}.navlinks a:hover{color:var(--accent)}.navbtn{background:transparent;border:1px solid var(--line);color:var(--text);padding:9px 13px;border-radius:10px;font-size:12px}.navbtn:hover{border-color:var(--accent)}.nav .cta{padding:9px 14px;background:var(--accent);color:var(--bg);border:0;border-radius:10px;font-size:12px;font-weight:800}.progress{position:absolute;bottom:-1px;height:2px;width:0;background:var(--accent)}
-.wrap{width:min(1240px,calc(100% - 48px));margin:auto}.hero{position:relative;min-height:675px;display:grid;grid-template-columns:1.22fr .78fr;gap:5%;align-items:center;overflow:hidden}.hero-inner{position:relative;z-index:1;padding:84px 0 72px}.eyebrow{font:700 11px/1.6 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.23em;color:var(--accent);text-transform:uppercase}.live{display:inline-flex;align-items:center;gap:8px;margin-bottom:22px;border:1px solid var(--line);padding:6px 13px;border-radius:100px;background:var(--glass);font-size:11px;color:var(--muted)}.live i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 13px var(--accent)}h1,h2,h3{line-height:1.07;letter-spacing:-.048em}h1{font-size:clamp(58px,8vw,122px);margin:13px 0 23px;font-weight:850}h1 span{color:var(--accent)}.hero .sub{font-size:clamp(16px,1.75vw,21px);max-width:530px;line-height:1.62}.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:30px}.btn{border:1px solid var(--line);border-radius:11px;padding:13px 20px;background:var(--glass);color:var(--text);font-weight:710;font-size:13px;display:inline-flex;align-items:center;gap:10px;justify-content:center;transition:transform .2s,border-color .2s}.btn:hover{transform:translateY(-2px);border-color:var(--accent)}.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}.hero-photo{position:relative;z-index:1;max-width:450px;margin:34px 0 34px auto;aspect-ratio:.82;padding:9px;background:linear-gradient(140deg,#4d9d9d,var(--line) 25%,#142b3e 80%);border-radius:24px;box-shadow:0 40px 110px var(--shadow);transform:rotate(1.5deg)}.hero-photo img{width:100%;height:100%;object-fit:cover;border-radius:16px;display:block;filter:saturate(.91)}.photo-chip{position:absolute;left:-24px;bottom:39px;background:var(--glass);border:1px solid var(--line);padding:14px 17px;border-radius:12px;backdrop-filter:blur(20px);box-shadow:0 14px 40px var(--shadow);font:11px/1.5 ui-monospace,monospace}.photo-chip strong{display:block;color:var(--accent);font-size:17px}.corner{position:absolute;right:-23px;top:30px;writing-mode:vertical-rl;color:var(--muted);font:10px ui-monospace,monospace;letter-spacing:.18em}.hero-bottom{display:flex;align-items:center;gap:22px;border-top:1px solid var(--line);padding:19px 0;color:var(--muted);font:11px/1.6 ui-monospace,monospace;letter-spacing:.11em}.hero-bottom span:last-child{margin-left:auto}
-.section{padding:105px 0;border-top:1px solid var(--line)}.section-top{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:35px}.section h2{font-size:clamp(39px,5.2vw,69px);margin:12px 0 0}.section-top>p{max-width:355px;margin-bottom:2px}.num{font:12px ui-monospace,monospace;color:var(--accent)}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:25px;min-height:280px;position:relative;overflow:hidden;transition:border .25s,transform .25s}.card:hover{border-color:var(--accent);transform:translateY(-5px)}.card:before{content:'';position:absolute;inset:0 0 auto 0;height:2px;background:linear-gradient(90deg,var(--accent),transparent);opacity:0}.card:hover:before{opacity:1}.card h3{font-size:28px;margin:40px 0 10px}.card p{font-size:13px}.card button{position:absolute;left:25px;bottom:25px;border:0;background:none;color:var(--accent);font:700 12px ui-monospace,monospace;text-align:left;padding:0}.card-icon{width:45px;height:45px;border:1px solid var(--line);border-radius:13px;display:grid;place-items:center;font-size:25px;color:var(--accent)}.tag{display:inline-block;border:1px solid var(--line);border-radius:40px;padding:6px 10px;color:var(--muted);font:10px ui-monospace,monospace;letter-spacing:.08em;margin-right:5px;margin-top:5px}
-.console{border:1px solid var(--line);background:var(--panel);border-radius:22px;overflow:hidden}.console-top{display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line);padding:17px 22px;color:var(--muted);font:11px ui-monospace,monospace}.dot{width:9px;height:9px;border:1px solid var(--line);border-radius:50%}.dot:first-child{background:#dd7973;border:0}.dot:nth-child(2){background:#e4bd6e;border:0}.dot:nth-child(3){background:#91cbaa;border:0}.console-top span:last-child{margin-left:auto}.tabs{display:flex;border-bottom:1px solid var(--line);overflow:auto}.tabs button{background:transparent;color:var(--muted);padding:17px 24px;border:0;border-right:1px solid var(--line);font:700 12px ui-monospace,monospace;white-space:nowrap}.tabs button[aria-selected="true"]{color:var(--accent);background:var(--bg2)}.lab-view{display:grid;grid-template-columns:1.05fr .95fr;gap:0;min-height:400px}.lab-sim{padding:30px;border-right:1px solid var(--line)}.lab-controls{padding:30px}.lab-title{font-size:22px;letter-spacing:-.04em;margin:7px 0}.lab-help{font-size:13px;margin:0 0 18px}.dial-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.dial{padding:13px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}.dial strong{display:block;color:var(--accent);font:700 22px ui-monospace,monospace}.dial span{font:10px ui-monospace,monospace;color:var(--muted)}.graph{width:100%;height:210px;background:var(--bg);border:1px solid var(--line);border-radius:13px;display:block}.control{display:block;margin:25px 0}.control .labelline{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:650}.control output{color:var(--accent);font-family:ui-monospace,monospace}input[type="range"]{display:block;width:100%;margin:14px 0;accent-color:var(--accent)}.status{border:1px solid var(--line);border-radius:12px;padding:14px;color:var(--muted);font:12px/1.6 ui-monospace,monospace;margin:14px 0}.status b{color:var(--accent)}.notice{font-size:11px;color:var(--muted);margin-top:15px}.orbit-svg{height:270px;width:100%;background:radial-gradient(circle at 50% 50%,#17364a,#07121d 70%);border:1px solid var(--line);border-radius:13px}.orbiting{transform-origin:210px 135px;animation:around 16s linear infinite}@keyframes around{to{transform:rotate(360deg)}}.hidden{display:none!important}
-.story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px}.story-image{position:relative}.story-image img{display:block;width:100%;max-height:460px;object-fit:cover;object-position:50% 32%;border-radius:18px;filter:saturate(.9)}.story-image:after{content:'INDUSTRY EXPOSURE / HAL';position:absolute;bottom:18px;left:18px;background:#080d16dc;color:#fff;border-radius:7px;padding:9px 13px;font:10px ui-monospace,monospace;letter-spacing:.1em}.timeline{border-left:1px solid var(--line);margin-top:26px;padding-left:28px}.event{position:relative;margin:0 0 25px}.event:before{content:'';position:absolute;left:-33px;top:7px;width:9px;height:9px;border:1px solid var(--accent);background:var(--bg);border-radius:50%}.event .date{font:11px ui-monospace,monospace;color:var(--accent)}.event h3{font-size:20px;margin:7px 0}.event p{font-size:13px;margin:5px 0}
-.resume-grid{display:grid;grid-template-columns:1fr .45fr;gap:18px}.resume-panel,.qr-panel{background:var(--glass);border:1px solid var(--line);border-radius:19px;padding:30px}.resume-panel{display:flex;gap:25px;align-items:center}.resume-panel img{width:138px;height:168px;object-fit:cover;border-radius:12px}.resume-panel h3{font-size:28px;margin:5px 0}.resume-panel p{font-size:13px;margin:10px 0}.qr-panel{text-align:center;display:flex;align-items:center;flex-direction:column;justify-content:center}.qr-panel img{width:135px;aspect-ratio:1;background:white;border:8px solid white;border-radius:8px}.qr-panel .subtitle{font:11px ui-monospace,monospace;color:var(--muted);margin-top:10px}.gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:13px}.gallery button{border:1px solid var(--line);padding:5px;border-radius:13px;background:var(--panel);overflow:hidden;aspect-ratio:1}.gallery img{width:100%;height:100%;object-fit:cover;border-radius:9px;transition:transform .3s}.gallery button:hover img{transform:scale(1.05)}
-.end{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:end}.end p{max-width:520px}footer{border-top:1px solid var(--line);padding:34px 0 50px;color:var(--muted);font:11px ui-monospace,monospace}.footrow{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footrow a:hover{color:var(--accent)}
-dialog{max-width:min(90vw,720px);max-height:85vh;overflow:auto;border:1px solid var(--line);background:var(--panel);border-radius:20px;color:var(--text);padding:30px;box-shadow:0 50px 200px #000b}dialog::backdrop{background:#000b;backdrop-filter:blur(9px)}.dialog-close{float:right;background:transparent;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 12px}.dialog-img{display:block;margin:auto;max-width:100%;max-height:68vh;border-radius:12px}.dialog-title{font-size:37px;margin:26px 0 8px}.dialog-p{line-height:1.75}.cmd{color:var(--accent);font:12px ui-monospace,monospace}.kbd{border:1px solid var(--line);border-radius:5px;padding:2px 6px;color:var(--muted)}
-#printResume{display:none}
-@media(max-width:990px){.navlinks{display:none}.nav .cta{margin-left:auto}.hero{grid-template-columns:1fr .7fr;gap:20px}.cards{grid-template-columns:repeat(2,1fr)}.resume-grid{grid-template-columns:1fr}.qr-panel{flex-direction:row;gap:20px;text-align:left}.qr-panel img{width:110px}.story-grid{gap:25px}}@media(max-width:720px){.wrap{width:calc(100% - 36px)}.nav{width:calc(100% - 36px);height:64px;gap:8px}.navbtn{display:none}.logo{font-size:10px}.hero{grid-template-columns:1fr;min-height:auto}.hero-inner{padding:60px 0 10px}.hero h1{font-size:clamp(58px,15vw,88px)}.hero-photo{width:min(85%,380px);margin:18px auto 50px;aspect-ratio:1.05;transform:none}.hero-bottom span:nth-child(2){display:none}.hero-bottom{gap:12px;font-size:9px}.section{padding:75px 0}.section-top{display:block}.section-top>p{max-width:100%}.section h2{font-size:44px}.lab-view,.story-grid,.end{grid-template-columns:1fr}.lab-sim{border-right:0;border-bottom:1px solid var(--line)}.cards{grid-template-columns:1fr}.card{min-height:245px}.gallery{grid-template-columns:repeat(3,1fr)}.resume-panel{padding:20px;gap:17px}.resume-panel img{width:95px;height:118px}.resume-panel h3{font-size:23px}.qr-panel{padding:20px}.console-top{padding:14px}.console-top span:last-child{font-size:9px}.dial strong{font-size:16px}.lab-sim,.lab-controls{padding:18px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}@media print{@page{size:A4;margin:15mm}header,main,footer,.bggrid,.aurora,#stars,dialog{display:none!important}body{background:#fff!important;color:#171b22!important;font:10pt/1.5 Arial,sans-serif}#printResume{display:block!important}#printResume h1{font-size:24pt;letter-spacing:0;margin-bottom:4px}#printResume h2{font-size:12pt;letter-spacing:0;border-bottom:1px solid #333;padding-bottom:4px;margin:18px 0 7px}#printResume p{color:#222;margin:3px 0 10px}#printResume ul{margin:2px 0 10px;padding-left:19px}#printResume .resume-head{display:flex;align-items:center;gap:15px;border-bottom:2px solid #222;padding-bottom:11px}#printResume img{width:70px;height:80px;object-fit:cover}#printResume .resume-name{flex:1}}
-</style>
-</head>
-<body data-theme="dark">
-<div class="bggrid"></div><div class="aurora"></div>
-<header><nav class="nav"><a href="#top" class="logo" aria-label="Back to top"><span class="sigil">SB</span><span>SAI BHARATH<br/>MISSION CONTROL</span></a><div class="navlinks"><a href="#missions">Missions</a><a href="#laboratory">Interactive Lab</a><a href="#journey">Journey</a><a href="#resume">Résumé</a><a href="#archive">Gallery</a></div><button class="navbtn" id="themeSwitch" aria-label="Switch light and dark themes">◐ THEME</button><a class="cta" href="#resume">OPEN DOSSIER ↗</a></nav><div class="progress" id="progress"></div></header>
-<main id="top">
-<div style="position:relative;overflow:hidden"><canvas id="stars" aria-hidden="true"></canvas><div class="wrap hero"><div class="hero-inner"><span class="live"><i></i> ENGINEERING PORTFOLIO / ONLINE EXPERIENCE</span><div class="eyebrow">Flight systems × computational intelligence</div><h1>Sai<br/>Bharath<span>.</span></h1><p class="sub">Exploring the frontier where <strong style="color:var(--text)">aerospace engineering</strong> meets <strong style="color:var(--text)">intelligent software</strong>.</p><p>Aeronautical Engineering student at MVJ College of Engineering, Bengaluru. Building simulation-driven projects, learning across disciplines and solving engineering problems.</p><div class="actions"><a class="btn primary" href="#laboratory">EXPLORE THE LIVE LAB <span aria-hidden="true">↗</span></a><a class="btn" href="#resume">VIEW MY RÉSUMÉ <span aria-hidden="true">↓</span></a></div></div><figure class="hero-photo"><img src="assets/photo2.jpg" alt="Sai Bharath S in a black blazer, smiling" fetchpriority="high"/><figcaption class="photo-chip">MISSION PROFILE<strong>SB / 001</strong> AEROSPACE + AI</figcaption><div class="corner" aria-hidden="true">EXPLORING THE NEXT FRONTIER — 2026</div></figure></div></div>
-<div class="wrap hero-bottom"><span>LOCATION / BENGALURU, INDIA</span><span>STATUS / LEARNING & BUILDING</span><span>SCROLL TO EXPLORE ↓</span></div>
-<section class="section" id="missions"><div class="wrap"><div class="section-top"><div><div class="eyebrow">01 / Selected missions</div><h2>Work that<br/>moves ideas forward.</h2></div><p>Each mission represents a software or engineering exploration. Select one to inspect its purpose and scope.</p></div><div class="cards" id="projectCards"></div></div></section>
-<section class="section" id="laboratory"><div class="wrap"><div class="section-top"><div><div class="eyebrow">02 / Interactive exhibits</div><h2>Don't just read.<br/><span style="color:var(--accent)">Experiment.</span></h2></div><p>Two hands-on browser simulations reveal the kinds of technical questions behind my projects.</p></div><div class="console"><div class="console-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span style="margin-left:14px">SB://ENGINEERING/LIVE-LAB</span><span>SIMULATED DATA • NOT VALIDATED</span></div><div class="tabs" role="tablist" aria-label="Engineering demonstrations"><button role="tab" aria-selected="true" aria-controls="uavView" id="uavTab">01 / UAV HEALTH MONITOR</button><button role="tab" aria-selected="false" aria-controls="spaceView" id="spaceTab">02 / ORBITAL POWER</button></div><div id="uavView" class="lab-view" role="tabpanel" aria-labelledby="uavTab"><div class="lab-sim"><div class="eyebrow">SKYNEX / Engine telemetry</div><h3 class="lab-title">A digital twin concept</h3><p class="lab-help">Move the controls or inject a fault to see an illustrative health assessment change in real time.</p><canvas id="signal" class="graph" aria-label="Illustrative changing telemetry signal" role="img"></canvas><div class="dial-row"><div class="dial"><strong id="tempRead">65°</strong><span>TEMPERATURE</span></div><div class="dial"><strong id="vibRead">2.0</strong><span>VIBRATION</span></div><div class="dial"><strong id="healthRead">100%</strong><span>HEALTH SCORE</span></div></div></div><div class="lab-controls"><div class="eyebrow">Mission parameters</div><label class="control"><span class="labelline">Engine temperature <output id="temperatureOut">65 °C</output></span><input type="range" id="temperature" min="30" max="120" value="65"/></label><label class="control"><span class="labelline">Vibration magnitude <output id="vibrationOut">2.0 mm/s</output></span><input type="range" id="vibration" min="0" max="10" step=".1" value="2"/></label><div class="status" aria-live="polite" id="healthStatus"><b>SIMULATION READY</b></div><div class="actions"><button class="btn primary" id="faultBtn">INJECT FAULT</button><button class="btn" id="resetBtn">RESET SYSTEM</button></div><p class="notice">Educational demo only. The score uses illustrative thresholds, not validated UAV fault-detection models.</p></div></div>
-<div id="spaceView" class="lab-view hidden" role="tabpanel" aria-labelledby="spaceTab"><div class="lab-sim"><div class="eyebrow">ORBITGUARD-X / Power balance</div><h3 class="lab-title">A spacecraft in orbit</h3><p class="lab-help">Orbit schematic is animated; power calculation responds to sunlight and changing electrical demand.</p><svg class="orbit-svg" viewBox="0 0 420 270" role="img" aria-label="Animated satellite circling a stylized planet Earth"><defs><radialGradient id="earthGrad" cx="30%" cy="25%"><stop stop-color="#5ac5dc"/><stop offset=".7" stop-color="#20618c"/><stop offset="1" stop-color="#112647"/></radialGradient></defs><circle cx="210" cy="135" r="109" fill="none" stroke="#6391a9" stroke-dasharray="4 7" opacity=".75"/><circle cx="210" cy="135" r="71" fill="url(#earthGrad)"/><path d="M178 81l29 14 3 21-16 14-6 22-22-3-17-23 13-21z M230 144l27 1 10 19-23 28-15-15z" fill="#6dbda6" opacity=".84"/><g class="orbiting"><g transform="translate(210 26)"><rect x="-12" y="-7" width="24" height="14" rx="3" fill="#f7e6cf"/><rect x="-36" y="-6" width="22" height="12" fill="#7bacfa"/><rect x="14" y="-6" width="22" height="12" fill="#7bacfa"/></g></g><text x="14" y="252" fill="#94bcd4" font-family="monospace" font-size="10">ORBIT / ILLUSTRATIVE</text></svg><div class="dial-row"><div class="dial"><strong id="solarRead">8 W</strong><span>SOLAR</span></div><div class="dial"><strong id="loadRead">4 W</strong><span>LOAD</span></div><div class="dial"><strong id="netRead">+4 W</strong><span>NET</span></div></div></div><div class="lab-controls"><div class="eyebrow">Power subsystem</div><label class="control"><span class="labelline">Electrical load <output id="loadOut">4 W</output></span><input type="range" id="loadSlider" min="1" max="12" value="4"/></label><div class="status" aria-live="polite" id="powerStatus"><b>DAYLIGHT / SOLAR GENERATION ACTIVE</b></div><div class="actions"><button class="btn primary" id="eclipseBtn">ENTER ECLIPSE</button><button class="btn" id="powerReset">RESET POWER</button></div><p class="notice">Simplified balance: solar generation − load. Not a validated orbital, battery, or spacecraft thermal model.</p></div></div></div></div></section>
-<section class="section" id="journey"><div class="wrap"><div class="section-top"><div><div class="eyebrow">03 / The journey</div><h2>Engineering is<br/>built through experience.</h2></div></div><div class="story-grid"><div class="story-image"><img src="assets/photo7.jpg" loading="lazy" alt="Sai Bharath S, portrait in formal attire"/></div><div><div class="eyebrow">Academic and industry journey</div><p>My interest sits at the intersection of real aerospace systems and the software that can model, monitor and explain them.</p><div class="timeline"><article class="event"><span class="date">JUL – AUG 2026 / INDUSTRY INTERNSHIP</span><h3>Hindustan Aeronautics Limited</h3><p>ALH Final Assembly, Helicopter Division. Exposure to helicopter assembly, composite materials, electrical systems, avionics and aircraft operations.</p></article><article class="event"><span class="date">2026 / SPACE HACKATHON</span><h3>STARFORGE ’26</h3><p>Hackathon participation as part of Team Veltora. Project exploration in space systems and intelligent software.</p></article><article class="event"><span class="date">2026 / HACKATHON</span><h3>DEXATHON 2026</h3><p>Received a certificate of appreciation.</p></article><article class="event"><span class="date">15 OCT 2026 / WORKSHOP</span><h3>Multi-Agent AI Workshop</h3><p>Explored concepts in multi-agent development and applied AI.</p></article><article class="event"><span class="date">ACADEMIC FOUNDATION</span><h3>MVJ College of Engineering</h3><p>B.E. Aeronautical Engineering, Bengaluru, India.</p></article></div></div></div></div></section>
-<section class="section" id="resume"><div class="wrap"><div class="section-top"><div><div class="eyebrow">04 / Professional dossier</div><h2>One click.<br/>My complete profile.</h2></div><p>A concise, printable engineering résumé is available immediately—no account or sign-in required.</p></div><div class="resume-grid"><div class="resume-panel"><img src="assets/photo4.jpg" alt="Formal portrait of Sai Bharath S" loading="lazy"/><div><div class="eyebrow">Personal engineering profile</div><h3>Sai Bharath S.</h3><p>Aeronautical Engineering Student<br/>MVJ College of Engineering · Bengaluru</p><div class="actions" style="margin-top:12px"><a class="btn primary" href="assets/resume.pdf" download="Sai_Bharath_S_Resume.pdf">DOWNLOAD RÉSUMÉ PDF ↓</a><button class="btn" id="printResumeBtn">PRINT</button><a class="btn" href="https://github.com/saibharaths7385-maker" target="_blank" rel="noopener noreferrer">GITHUB ↗</a></div></div></div><div class="qr-panel"><img src="assets/portfolio-qr.png" alt="QR code targeting planned GitHub Pages address"/><div><div class="eyebrow">Scan / access</div><div style="font-weight:750;margin-top:6px">Your digital résumé</div><div class="subtitle" id="qrNote">QR activates after publishing.</div></div></div></div></div></section>
-<section class="section" id="archive"><div class="wrap"><div class="section-top"><div><div class="eyebrow">05 / Portrait archive</div><h2>The human<br/>behind the work.</h2></div><p>A curated set of portraits. Select any image to open it in full size.</p></div><div class="gallery" id="gallery"></div></div></section>
-<section class="section"><div class="wrap end"><div><div class="eyebrow">06 / Open channel</div><h2>Let's build<br/>what's next.</h2><p>Interested in aerospace engineering, simulation, intelligent systems or engineering software? Explore my work or connect through GitHub.</p></div><div class="actions" style="justify-content:flex-end"><a class="btn primary" href="https://github.com/saibharaths7385-maker" target="_blank" rel="noopener noreferrer">VISIT GITHUB ↗</a><button class="btn" id="shareButton">SHARE PORTFOLIO ↗</button></div></div></section>
-</main>
-<footer><div class="wrap footrow"><span>© 2026 SAI BHARATH S. / ENGINEERING PORTFOLIO</span><span>BUILT TO DEMONSTRATE, NOT JUST DESCRIBE.</span><a href="#top">BACK TO TOP ↑</a></div></footer>
-<dialog id="details" aria-label="Detailed portfolio information"><button class="dialog-close" id="closeDialog" aria-label="Close">✕</button><div id="dialogContent"></div></dialog>
-<div id="printResume" aria-hidden="true"><div class="resume-head"><img src="assets/photo4.jpg" alt=""/><div class="resume-name"><h1>Sai Bharath S</h1><div>Aeronautical Engineering Student | Aerospace × Artificial Intelligence</div><div>Bengaluru, India | github.com/saibharaths7385-maker</div></div></div><h2>Professional Summary</h2><p>Aeronautical engineering undergraduate interested in aircraft systems, artificial intelligence, simulation-driven engineering and technical software development. Experience developing exploratory software prototypes and participating in aerospace and AI-focused learning activities.</p><h2>Education</h2><p><b>B.E. Aeronautical Engineering</b> — MVJ College of Engineering, Bengaluru</p><h2>Industry Experience</h2><p><b>Hindustan Aeronautics Limited (HAL)</b> — ALH Final Assembly, Helicopter Division<br/>24 July – 22 August 2026</p><p>Internship exposure to helicopter assembly, composite materials, electrical systems, avionics and aircraft operations.</p><h2>Selected Projects</h2><ul><li><b>SKYNEX:</b> UAV digital-twin simulation exploring telemetry, anomaly detection, degradation and predictive maintenance.</li><li><b>ORBITGUARD-X:</b> Software-only spacecraft systems and fault-management simulation exploration.</li><li><b>NEUROBRIDGE:</b> Hybrid neural-symbolic AI prototype combining neural inference and editable safety rules.</li><li><b>SYNAPSE:</b> Multi-agent software engineering platform project exploring planning, coding, testing and repair agents.</li></ul><h2>Technical Interests</h2><p>Python, software prototyping, artificial intelligence, engineering simulations, UAV systems, avionics, aircraft structures and composite materials.</p><h2>Activities & Recognition</h2><p>STARFORGE ’26 — Space hackathon participant, Team Veltora<br/>DEXATHON 2026 — Certificate of appreciation<br/>Multi-Agent AI Workshop — 15 October 2026</p><p style="font-size:8pt;margin-top:20px">This résumé summarizes self-reported portfolio work; project prototypes are not represented as operational aerospace systems.</p></div>
-<script>
-(()=>{'use strict';
-const $=id=>document.getElementById(id);
-const projects=[{name:'SKYNEX',subtitle:'UAV digital twin',glyph:'✦',desc:'A simulation-driven exploration of UAV engine telemetry, abnormal-behaviour detection, degradation and predictive-maintenance concepts.',details:'Mission-dependent simulated engine data; telemetry-driven dashboard concepts; anomaly detection and degradation trends. This remains a development project—no real-aircraft operational validation is claimed.',focus:['AEROSPACE','DIGITAL TWIN','SIMULATION']},{name:'ORBITGUARD-X',subtitle:'Spacecraft systems',glyph:'◎',desc:'A software-first environment for exploring spacecraft power, thermal behaviour, telemetry and fault management.',details:'A spacecraft simulation concept spanning environmental and power changes, fault-handling logic and visual explanations. Demonstrations are software models, not flight-proven systems.',focus:['SPACE','SYSTEMS','FAULT LOGIC']},{name:'NEUROBRIDGE',subtitle:'Neural-symbolic AI',glyph:'⌘',desc:'A prototype bringing together neural-network inference and editable decision rules with an inspectable reasoning trace.',details:'An interactive neural-symbolic lab featuring editable conditions, comparisons and model evaluation tools. Intended for explainable software experimentation.',focus:['AI','RULES','INTERPRETABILITY']},{name:'SYNAPSE',subtitle:'Multi-agent engineering',glyph:'⌁',desc:'An engineering software platform concept in which specialized AI agents collaborate on planning, coding, testing and refinement.',details:'Experimentation with engineering-agent roles and coordination under practical computing constraints. Features vary by development stage.',focus:['AGENTS','SOFTWARE','ENGINEERING']}];
-$('projectCards').innerHTML=projects.map((p,i)=>`<article class="card"><div class="card-icon" aria-hidden="true">${p.glyph}</div><h3>${p.name}</h3><p>${p.desc}</p><button type="button" data-mission="${i}">OPEN MISSION DOSSIER ↗</button></article>`).join('');
-const open=(html)=>{$('dialogContent').innerHTML=html;$('details').showModal()};document.querySelectorAll('[data-mission]').forEach(b=>b.addEventListener('click',()=>{let p=projects[Number(b.dataset.mission)];open(`<div class="eyebrow">MISSION / ${p.subtitle.toUpperCase()}</div><h2 class="dialog-title">${p.name}</h2><p class="dialog-p">${p.details}</p><div>${p.focus.map(s=>`<span class="tag">${s}</span>`).join('')}</div>`) }));
-$('gallery').innerHTML=Array.from({length:10},(_,i)=>`<button type="button" data-photo="${i+1}" aria-label="Open portrait ${i+1}"><img loading="lazy" alt="Sai Bharath portrait ${i+1}" src="assets/photo${i+1}.jpg"/></button>`).join('');document.querySelectorAll('[data-photo]').forEach(b=>b.addEventListener('click',()=>open(`<img class="dialog-img" src="assets/photo${b.dataset.photo}.jpg" alt="Full-size portrait"/>`)));$('closeDialog').onclick=()=>$('details').close();$('details').addEventListener('click',e=>{if(e.target===$('details'))$('details').close()});
-$('themeSwitch').onclick=()=>{document.body.dataset.theme=document.body.dataset.theme==='dark'?'light':'dark';};
-$('printResumeBtn').onclick=()=>window.print();const expected='https://saibharaths7385-maker.github.io/mission-control-portfolio/';const published=location.hostname==='saibharaths7385-maker.github.io'&&location.pathname.startsWith('/mission-control-portfolio/');if(published)$('qrNote').textContent='QR opens this published portfolio.';
-$('shareButton').onclick=async()=>{const url=published?location.href.split('#')[0]:expected;if(!published){open(`<div class="eyebrow">PUBLICATION PENDING</div><h2 class="dialog-title">The portfolio is not live yet.</h2><p>Publish the files to GitHub Pages first, then share the QR or the public link.</p><p class="cmd">${expected}</p>`);return}try{if(navigator.share)await navigator.share({title:document.title,url});else if(navigator.clipboard){await navigator.clipboard.writeText(url);open('<h2 class="dialog-title">Link copied</h2><p>The portfolio address was copied to your clipboard.</p>')}else open(`<p class="cmd">${url}</p>`)}catch(e){/* user cancelled */}};
-const selectTab=which=>{let u=which==='uav';$('uavView').classList.toggle('hidden',!u);$('spaceView').classList.toggle('hidden',u);$('uavTab').setAttribute('aria-selected',String(u));$('spaceTab').setAttribute('aria-selected',String(!u))};$('uavTab').onclick=()=>selectTab('uav');$('spaceTab').onclick=()=>selectTab('space');
-const draw=()=>{const c=$('signal'),rect=c.getBoundingClientRect(),w=Math.max(100,Math.floor(rect.width*devicePixelRatio)),h=Math.max(100,Math.floor(rect.height*devicePixelRatio));if(c.width!==w||c.height!==h){c.width=w;c.height=h}const ctx=c.getContext('2d');ctx.clearRect(0,0,w,h);ctx.strokeStyle='#34566e';ctx.lineWidth=Math.max(1,devicePixelRatio);for(let i=1;i<5;i++){ctx.beginPath();ctx.moveTo(0,i*h/5);ctx.lineTo(w,i*h/5);ctx.stroke()}const vib=Number($('vibration').value),t=Number($('temperature').value);ctx.strokeStyle='#90efcf';ctx.lineWidth=2*devicePixelRatio;ctx.beginPath();for(let i=0;i<w;i++){let x=i/w;let y=.5+Math.sin(x*36)*(.05+vib*.025)+Math.sin(x*107)*(.014+Math.max(0,t-65)*.001);if(!i)ctx.moveTo(i,h*y);else ctx.lineTo(i,h*y)}ctx.stroke()};
-const health=()=>{let t=Number($('temperature').value),v=Number($('vibration').value),score=Math.max(0,Math.round(100-Math.max(0,t-65)*1.3-Math.max(0,v-2)*7));$('temperatureOut').textContent=t+' °C';$('vibrationOut').textContent=v.toFixed(1)+' mm/s';$('tempRead').textContent=t+'°';$('vibRead').textContent=v.toFixed(1);$('healthRead').textContent=score+'%';const status=score<45?'CRITICAL / SIMULATED INSPECTION REQUIRED':score<75?'CAUTION / SIMULATED ELEVATED STRESS':'NORMAL / WITHIN ILLUSTRATIVE LIMITS';$('healthStatus').innerHTML=`<b>${status}</b><br/>Estimated illustrative health score: ${score}%`;draw()};$('temperature').oninput=$('vibration').oninput=health;$('faultBtn').onclick=()=>{$('temperature').value=108;$('vibration').value=8;health()};$('resetBtn').onclick=()=>{$('temperature').value=65;$('vibration').value=2;health()};
-let eclipse=false;const power=()=>{let load=Number($('loadSlider').value),solar=eclipse?0:8,net=solar-load;$('loadOut').textContent=load+' W';$('solarRead').textContent=solar+' W';$('loadRead').textContent=load+' W';$('netRead').textContent=(net>0?'+':'')+net+' W';$('powerStatus').innerHTML=`<b>${eclipse?'ECLIPSE / SOLAR GENERATION OFF':'SUNLIGHT / SOLAR GENERATION ACTIVE'}</b><br/>${net>=0?'Illustrative surplus available.':'Illustrative battery support required.'}`;$('eclipseBtn').textContent=eclipse?'EXIT ECLIPSE':'ENTER ECLIPSE'};$('loadSlider').oninput=power;$('eclipseBtn').onclick=()=>{eclipse=!eclipse;power()};$('powerReset').onclick=()=>{eclipse=false;$('loadSlider').value=4;power()};
-const updateProgress=()=>{$('progress').style.width=Math.min(100,100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+'%'};addEventListener('scroll',updateProgress,{passive:true});const star=$('stars');let stars=[],cw=0,ch=0;const setup=()=>{let box=star.getBoundingClientRect();cw=Math.max(1,box.width);ch=Math.max(1,box.height);star.width=Math.round(cw*devicePixelRatio);star.height=Math.round(ch*devicePixelRatio);star.getContext('2d').setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);stars=Array.from({length:Math.min(90,Math.floor(cw*ch/9500))},(_,i)=>({x:(i*89.13%101)/101*cw,y:(i*37.71%103)/103*ch,r:1+(i%4)*.24}));let ctx=star.getContext('2d');ctx.clearRect(0,0,cw,ch);for(const s of stars){ctx.fillStyle='#b6e4f7';ctx.globalAlpha=.13+s.r*.14;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;draw()};addEventListener('resize',setup);health();power();setup();updateProgress();
-})();
-</script></body></html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#080d16" />
+    <meta
+      name="description"
+      content="Sai Bharath S — Aeronautical Engineering, Artificial Intelligence, simulation and software portfolio."
+    />
+    <meta property="og:title" content="Sai Bharath S — Mission Control" />
+    <meta
+      property="og:description"
+      content="An interactive engineering portfolio exploring the intersection of flight and intelligent systems."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/orbit.png" />
+    <title>Sai Bharath S — Mission Control</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="components.css" />
+    <link rel="stylesheet" href="desktop.css" />
+  </head>
+  <body>
+    <header>
+      <button id="brand" data-go="0" aria-label="Mission Control home">
+        <svg
+          viewBox="0 0 48 42"
+          width="45"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.6"
+        >
+          <circle cx="23" cy="21" r="17" />
+          <ellipse
+            cx="23"
+            cy="21"
+            rx="25"
+            ry="6"
+            transform="rotate(-31 23 21)"
+            stroke="#71dfff"
+          />
+          <path d="M23 7l8 21-8-5-8 5Z" fill="white" stroke="none" /></svg
+        >Mission Control
+      </button>
+      <div class="system">
+        <span class="online">System online</span><time></time
+        ><button id="screen" aria-label="Enter fullscreen" title="Fullscreen">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section id="top">
+        <div class="intro">
+          <div class="kicker">Engineering portfolio <i></i> 2026</div>
+          <h1>Sai<br />Bharath S<span>.</span></h1>
+          <p>
+            Aeronautical engineering student exploring<br class="wide" />
+            flight simulation and artificial intelligence.
+          </p>
+          <div class="actions">
+            <button id="start" class="btn primary">
+              <svg viewBox="0 0 24 24">
+                <path fill="currentColor" d="M6 4l13 8-13 8Z" /></svg
+              >Start presentation
+            </button>
+            <button class="btn" data-go="1">
+              View projects
+              <b
+                ><svg viewBox="0 0 24 24" class="out">
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></b>
+            </button>
+          </div>
+        </div>
+        <button id="beacon" aria-label="Open orbital power simulation">
+          <i></i
+          ><span
+            >OrbitGuard-X
+            <svg viewBox="0 0 24 24" class="out">
+              <path d="M5 19 19 5M6 5h13v13" /></svg
+          ></span>
+        </button>
+      </section>
+      <div id="window" hidden>
+        <div id="bar">
+          <strong id="caption"></strong
+          ><button id="min" title="Minimize" aria-label="Minimize">−</button
+          ><button id="max" title="Maximize" aria-label="Maximize">□</button
+          ><button id="close" title="Close" aria-label="Close">×</button>
+        </div>
+        <div id="viewport" tabindex="-1">
+          <section id="missions">
+            <div class="kicker">Selected work</div>
+            <h2>Project files</h2>
+            <div id="projects"></div>
+          </section>
+          <section id="laboratory">
+            <div
+              class="tabs"
+              role="tablist"
+              aria-label="Engineering demonstrations"
+            >
+              <button
+                role="tab"
+                aria-selected="true"
+                aria-controls="uavView"
+                id="uavTab"
+              >
+                01 / UAV HEALTH MONITOR</button
+              ><button
+                role="tab"
+                aria-selected="false"
+                aria-controls="spaceView"
+                id="spaceTab"
+              >
+                02 / ORBITAL POWER
+              </button>
+            </div>
+            <div
+              id="uavView"
+              class="lab-view"
+              role="tabpanel"
+              aria-labelledby="uavTab"
+            >
+              <div class="lab-sim">
+                <div class="eyebrow">SKYNEX / Engine telemetry</div>
+                <h3 class="lab-title">A digital twin concept</h3>
+                <p class="lab-help">
+                  Move the controls or inject a fault to see an illustrative
+                  health assessment change in real time.
+                </p>
+                <canvas
+                  id="signal"
+                  class="graph"
+                  aria-label="Illustrative changing telemetry signal"
+                  role="img"
+                ></canvas>
+                <div class="dial-row">
+                  <div class="dial">
+                    <strong id="tempRead">65°</strong><span>TEMPERATURE</span>
+                  </div>
+                  <div class="dial">
+                    <strong id="vibRead">2.0</strong><span>VIBRATION</span>
+                  </div>
+                  <div class="dial">
+                    <strong id="healthRead">100%</strong
+                    ><span>HEALTH SCORE</span>
+                  </div>
+                </div>
+              </div>
+              <div class="lab-controls">
+                <div class="eyebrow">Mission parameters</div>
+                <label class="control"
+                  ><span class="labelline"
+                    >Engine temperature
+                    <output id="temperatureOut">65 °C</output></span
+                  ><input
+                    type="range"
+                    id="temperature"
+                    min="30"
+                    max="120"
+                    value="65" /></label
+                ><label class="control"
+                  ><span class="labelline"
+                    >Vibration magnitude
+                    <output id="vibrationOut">2.0 mm/s</output></span
+                  ><input
+                    type="range"
+                    id="vibration"
+                    min="0"
+                    max="10"
+                    step=".1"
+                    value="2"
+                /></label>
+                <div class="status" aria-live="polite" id="healthStatus">
+                  <b>SIMULATION READY</b>
+                </div>
+                <div class="actions">
+                  <button class="btn primary" id="faultBtn">INJECT FAULT</button
+                  ><button class="btn" id="resetBtn">RESET SYSTEM</button>
+                </div>
+                <p class="notice">
+                  Educational demo only. The score uses illustrative thresholds,
+                  not validated UAV fault-detection models.
+                </p>
+              </div>
+            </div>
+            <div
+              id="spaceView"
+              class="lab-view hidden"
+              role="tabpanel"
+              aria-labelledby="spaceTab"
+            >
+              <div class="lab-sim">
+                <div class="eyebrow">ORBITGUARD-X / Power balance</div>
+                <h3 class="lab-title">A spacecraft in orbit</h3>
+                <p class="lab-help">
+                  Orbit schematic is animated; power calculation responds to
+                  sunlight and changing electrical demand.
+                </p>
+                <svg
+                  class="orbit-svg"
+                  viewBox="0 0 420 270"
+                  role="img"
+                  aria-label="Animated satellite circling a stylized planet Earth"
+                >
+                  <defs>
+                    <radialGradient id="earthGrad" cx="30%" cy="25%">
+                      <stop stop-color="#5ac5dc" />
+                      <stop offset=".7" stop-color="#20618c" />
+                      <stop offset="1" stop-color="#112647" />
+                    </radialGradient>
+                  </defs>
+                  <circle
+                    cx="210"
+                    cy="135"
+                    r="109"
+                    fill="none"
+                    stroke="#6391a9"
+                    stroke-dasharray="4 7"
+                    opacity=".75"
+                  />
+                  <circle cx="210" cy="135" r="71" fill="url(#earthGrad)" />
+                  <path
+                    d="M178 81l29 14 3 21-16 14-6 22-22-3-17-23 13-21z M230 144l27 1 10 19-23 28-15-15z"
+                    fill="#6dbda6"
+                    opacity=".84"
+                  />
+                  <g class="orbiting">
+                    <g transform="translate(210 26)">
+                      <rect
+                        x="-12"
+                        y="-7"
+                        width="24"
+                        height="14"
+                        rx="3"
+                        fill="#f7e6cf"
+                      />
+                      <rect
+                        x="-36"
+                        y="-6"
+                        width="22"
+                        height="12"
+                        fill="#7bacfa"
+                      />
+                      <rect
+                        x="14"
+                        y="-6"
+                        width="22"
+                        height="12"
+                        fill="#7bacfa"
+                      />
+                    </g>
+                  </g>
+                  <text
+                    x="14"
+                    y="252"
+                    fill="#94bcd4"
+                    font-family="monospace"
+                    font-size="10"
+                  >
+                    ORBIT / ILLUSTRATIVE
+                  </text>
+                </svg>
+                <div class="dial-row">
+                  <div class="dial">
+                    <strong id="solarRead">8 W</strong><span>SOLAR</span>
+                  </div>
+                  <div class="dial">
+                    <strong id="loadRead">4 W</strong><span>LOAD</span>
+                  </div>
+                  <div class="dial">
+                    <strong id="netRead">+4 W</strong><span>NET</span>
+                  </div>
+                </div>
+              </div>
+              <div class="lab-controls">
+                <div class="eyebrow">Power subsystem</div>
+                <label class="control"
+                  ><span class="labelline"
+                    >Electrical load <output id="loadOut">4 W</output></span
+                  ><input
+                    type="range"
+                    id="loadSlider"
+                    min="1"
+                    max="12"
+                    value="4"
+                /></label>
+                <div class="status" aria-live="polite" id="powerStatus">
+                  <b>DAYLIGHT / SOLAR GENERATION ACTIVE</b>
+                </div>
+                <div class="actions">
+                  <button class="btn primary" id="eclipseBtn">
+                    ENTER ECLIPSE</button
+                  ><button class="btn" id="powerReset">RESET POWER</button>
+                </div>
+                <p class="notice">
+                  Simplified balance: solar generation − load. Not a validated
+                  orbital, battery, or spacecraft thermal model.
+                </p>
+              </div>
+            </div>
+            <div class="lab-view hidden" id="aiView">
+              <div class="lab-sim">
+                <div class="eyebrow">Neurobridge / Rule trace</div>
+                <h2>Review or accept?</h2>
+                <p>
+                  Try a fictional image classifier. A rule checks the model’s
+                  confidence before accepting its prediction.
+                </p>
+                <p>
+                  Adjust the threshold to see why the same prediction can lead
+                  to a different decision.
+                </p>
+              </div>
+              <div class="lab-controls">
+                <label
+                  >Model confidence<input
+                    type="range"
+                    id="confidence"
+                    value="84" /></label
+                ><label
+                  >Acceptance threshold<input
+                    type="range"
+                    id="threshold"
+                    value="90"
+                /></label>
+                <div id="decision" class="status" aria-live="polite"></div>
+                <small>Illustrative logic with simulated inputs.</small>
+              </div>
+            </div>
+            <div class="lab-view hidden" id="agentView">
+              <div class="lab-sim">
+                <div class="eyebrow">Synapse / Workflow walkthrough</div>
+                <h2>From idea to review</h2>
+                <p>
+                  Step through an example build of a unit converter. This
+                  walkthrough uses sample outputs and runs locally.
+                </p>
+                <button id="advance" class="btn primary">Next stage →</button>
+              </div>
+              <div class="lab-controls" id="stages" aria-live="polite"></div>
+            </div>
+            <button class="btn" id="labCode">
+              View code
+              <svg viewBox="0 0 24 24" class="out">
+                <path d="M5 19 19 5M6 5h13v13" />
+              </svg>
+            </button>
+          </section>
+          <section id="source">
+            <div class="editor">
+              <select aria-label="Project" id="project"></select
+              ><select aria-label="Source file" id="file"></select
+              ><button class="btn" id="copy">Copy code</button
+              ><button class="btn" id="run">Open demo →</button>
+            </div>
+            <p id="origin"></p>
+            <pre tabindex="0"><code id="code"></code></pre>
+          </section>
+          <section id="journey">
+            <div class="kicker">Education & experience</div>
+            <h2>Flight log</h2>
+            <div class="timeline">
+              <article class="event">
+                <span class="date">JUL – AUG 2026 / INDUSTRY INTERNSHIP</span>
+                <h3>Hindustan Aeronautics Limited</h3>
+                <p>
+                  ALH Final Assembly, Helicopter Division. Exposure to
+                  helicopter assembly, composite materials, electrical systems,
+                  avionics and aircraft operations.
+                </p>
+              </article>
+              <article class="event">
+                <span class="date">2026 / SPACE HACKATHON</span>
+                <h3>STARFORGE ’26</h3>
+                <p>
+                  Hackathon participation as part of Team Veltora. Project
+                  exploration in space systems and intelligent software.
+                </p>
+              </article>
+              <article class="event">
+                <span class="date">2026 / HACKATHON</span>
+                <h3>DEXATHON 2026</h3>
+                <p>Received a certificate of appreciation.</p>
+              </article>
+              <article class="event">
+                <span class="date">15 OCT 2026 / WORKSHOP</span>
+                <h3>Multi-Agent AI Workshop</h3>
+                <p>
+                  Explored concepts in multi-agent development and applied AI.
+                </p>
+              </article>
+              <article class="event">
+                <span class="date">ACADEMIC FOUNDATION</span>
+                <h3>MVJ College of Engineering</h3>
+                <p>B.E. Aeronautical Engineering, Bengaluru, India.</p>
+              </article>
+            </div>
+          </section>
+          <section id="resume">
+            <div class="kicker">Professional profile</div>
+            <h2>Résumé</h2>
+            <div class="resume-grid">
+              <div class="resume-panel">
+                <div>
+                  <div class="eyebrow">Personal engineering profile</div>
+                  <h3>Sai Bharath S.</h3>
+                  <p>
+                    Aeronautical Engineering Student<br />MVJ College of
+                    Engineering · Bengaluru
+                  </p>
+                  <div class="actions" style="margin-top: 12px">
+                    <a
+                      class="btn primary"
+                      href="assets/resume.pdf"
+                      download="Sai_Bharath_S_Resume.pdf"
+                      >DOWNLOAD RÉSUMÉ PDF ↓</a
+                    ><button class="btn" id="printResumeBtn">PRINT</button
+                    ><a
+                      class="btn"
+                      href="https://github.com/saibharaths7385-maker"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GITHUB
+                      <svg viewBox="0 0 24 24" class="out">
+                        <path d="M5 19 19 5M6 5h13v13" /></svg
+                    ></a>
+                  </div>
+                </div>
+              </div>
+              <div class="qr-panel">
+                <img
+                  src="assets/portfolio-qr.png"
+                  alt="QR code for the portfolio"
+                />
+                <div>
+                  <div class="eyebrow">Scan / access</div>
+                  <div style="font-weight: 750; margin-top: 6px">
+                    Portfolio QR
+                  </div>
+                  <div class="subtitle" id="qrNote">
+                    Scan to open this portfolio.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section id="about">
+            <img src="assets/photo1.jpg" alt="Sai Bharath S in a pink shirt" />
+            <div>
+              <div class="kicker">Bengaluru, India</div>
+              <h2>Behind the work</h2>
+              <p>
+                I’m Sai Bharath S, an aeronautical engineering student at MVJ
+                College of Engineering.
+              </p>
+              <p>
+                I build simulations to explore questions about flight. How do we
+                spot a change in engine health? What happens to a satellite’s
+                power supply when it moves into Earth’s shadow?
+              </p>
+              <p>
+                My work also explores how software agents and human reviewers
+                can solve problems together.
+              </p>
+              <div class="actions">
+                <a
+                  class="btn primary"
+                  href="https://github.com/saibharaths7385-maker"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub
+                  <svg viewBox="0 0 24 24" class="out">
+                    <path d="M5 19 19 5M6 5h13v13" /></svg></a
+                ><button class="btn" id="shareButton">Share portfolio</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div id="count"></div>
+      <nav aria-label="Desktop apps"></nav>
+      <div id="arrows">
+        <button id="prev" aria-label="Previous slide">←</button
+        ><button id="next" aria-label="Next slide">→</button>
+      </div>
+    </footer>
+    <dialog id="details" aria-label="Detailed portfolio information">
+      <button class="dialog-close" id="closeDialog" aria-label="Close">
+        ✕
+      </button>
+      <div id="dialogContent"></div>
+    </dialog>
+    <div id="printResume" aria-hidden="true">
+      <div class="resume-head">
+        <div class="resume-name">
+          <h1>Sai Bharath S</h1>
+          <div>
+            Aeronautical Engineering Student | Aerospace × Artificial
+            Intelligence
+          </div>
+          <div>Bengaluru, India | github.com/saibharaths7385-maker</div>
+        </div>
+      </div>
+      <h2>Professional Summary</h2>
+      <p>
+        Aeronautical engineering undergraduate interested in aircraft systems,
+        artificial intelligence, simulation-driven engineering and technical
+        software development. Experience developing exploratory software
+        prototypes and participating in aerospace and AI-focused learning
+        activities.
+      </p>
+      <h2>Education</h2>
+      <p>
+        <b>B.E. Aeronautical Engineering</b> — MVJ College of Engineering,
+        Bengaluru
+      </p>
+      <h2>Industry Experience</h2>
+      <p>
+        <b>Hindustan Aeronautics Limited (HAL)</b> — ALH Final Assembly,
+        Helicopter Division<br />24 July – 22 August 2026
+      </p>
+      <p>
+        Internship exposure to helicopter assembly, composite materials,
+        electrical systems, avionics and aircraft operations.
+      </p>
+      <h2>Selected Projects</h2>
+      <ul>
+        <li>
+          <b>SKYNEX:</b> UAV digital-twin simulation exploring telemetry,
+          anomaly detection, degradation and predictive maintenance.
+        </li>
+        <li>
+          <b>ORBITGUARD-X:</b> Software-only spacecraft systems and
+          fault-management simulation exploration.
+        </li>
+        <li>
+          <b>NEUROBRIDGE:</b> Hybrid neural-symbolic AI prototype combining
+          neural inference and editable safety rules.
+        </li>
+        <li>
+          <b>SYNAPSE:</b> Multi-agent software engineering platform project
+          exploring planning, coding, testing and repair agents.
+        </li>
+      </ul>
+      <h2>Technical Interests</h2>
+      <p>
+        Python, software prototyping, artificial intelligence, engineering
+        simulations, UAV systems, avionics, aircraft structures and composite
+        materials.
+      </p>
+      <h2>Activities & Recognition</h2>
+      <p>
+        STARFORGE ’26 — Space hackathon participant, Team Veltora<br />DEXATHON
+        2026 — Certificate of appreciation<br />Multi-Agent AI Workshop — 15
+        October 2026
+      </p>
+      <p style="font-size: 8pt; margin-top: 20px">
+        This résumé summarizes self-reported portfolio work; project prototypes
+        are not represented as operational aerospace systems.
+      </p>
+    </div>
+    <script src="lab.js"></script>
+    <script src="desktop.js"></script>
+  </body>
+</html>

@@ -1,23 +1,15 @@
-# Sai Bharath S — Mission Control
+# Sai Bharath S · Mission Control
 
-An interactive, responsive, static portfolio website. It works entirely in the browser without server dependencies, paid APIs or AI inference credits.
+[Open the portfolio](https://saibharaths7385-maker.github.io/mission-control-portfolio/)
 
-## Publish (free GitHub Pages)
-1. Create a **public** GitHub repository exactly named `mission-control-portfolio` under `saibharaths7385-maker`.
-2. Upload the *contents* of this folder directly to repository root: `index.html`, `assets/`, `.nojekyll` and `README.md`.
-3. In repository **Settings → Pages → Build and deployment**, set **Source: Deploy from a branch**, **Branch: main**, **Folder: /(root)** and save.
-4. When GitHub reports the deployment successful, visit: `https://saibharaths7385-maker.github.io/mission-control-portfolio/`.
-5. Test all links, photos and QR code on your phone before distributing it.
+Open a desktop app from the dock, or select **Start presentation**. Use the arrows or swipe between slides. Escape returns to the desktop. The final slide introduces Sai Bharath.
 
-## QR code
-`assets/portfolio-qr.png` points to the *planned* URL above. It **will not work as a portfolio link until the site is published at that exact URL**. Keep the repo name unchanged if you want to reuse the QR.
+## Projects and code
 
-## Functionality and scope
-- Simulated UAV health monitor and orbit power demos are **illustrative** (not validated engineering models).
-- The primary résumé action downloads `assets/resume.pdf`. A separate print action uses the browser print interface.
-- Portraits are included as submitted in the earlier portfolio package.
-- Site contents are based on user-provided project and experience details; review publicly visible text before publishing.
-- Public GitHub repository means that the photographs and source become publicly accessible.
+The in-page reader contains selected public Python files from [SKYNEX](https://github.com/saibharaths7385-maker/dexathon-final/tree/main/backend/twin) and [Synapse](https://github.com/saibharaths7385-maker/MULTI-AGENT-/blob/main/backend/core.py). It also displays the JavaScript logic behind all four interactive examples. The browser demonstrations are illustrative. No backend, model credentials or paid services are required.
 
-## Local preview
-Open `index.html` in a modern browser. You can also run `python -m http.server 8000` from this folder and visit `http://localhost:8000`.
+## Hosting
+
+Run `python -m http.server 3000` here for local testing. GitHub Pages publishes the root of `gh-pages`. Keep the repository name and public URL unchanged for the printed QR code.
+
+The satellite wallpaper was generated for this site. Manrope is served locally under the SIL Open Font License in assets/manrope-license.txt.
